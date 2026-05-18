@@ -19,7 +19,7 @@ pytest-benchmark>=4.0.0
 
 # Test utilities
 faker>=18.0.0
-hypothesis>=6.75.0
+hypothesis>=6.152.7
 
 # Already in main requirements but needed for tests
 geopandas>=0.12.0
